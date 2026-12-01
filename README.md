@@ -18,6 +18,7 @@ INSTRUCCIONES:
 5. Vuelve a digitar los simbolos "//" al inicio de la función que acabas de ejecutar
 6. Repite desde el paso 2 si deseas probar otra(s) funcione(s) y/o
 7. Fin.
+8. Muchas gracias.
 
 ------------------------------------------
 ------------------------------------------
